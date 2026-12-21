@@ -1,4 +1,4 @@
-# CD39_log_analyzer – Analizador de logs de seguridad con Python
+# CS39_log_analyzer – Analizador de logs de seguridad con Python
 
 ## Introducción
 
@@ -115,7 +115,7 @@ python log_analyzer.py -f access.log
 
 **3. Consultar los resultados:**
 
-El programa mostrará las estadísticas y los eventos detectados en la terminal. También generará automáticamente:
+El programa mostrará las estadísticas y los eventos detectados en la terminal. También generará automáticamente un informe en formato JSON:
 
 ```text
 informe_logs.json
@@ -151,5 +151,3 @@ Este proyecto constituye una primera versión funcional sobre la que se pueden i
 Con este proyecto he trabajado en la automatización del análisis de registros desde una perspectiva de ciberseguridad, combinando procesamiento de texto, expresiones regulares, estructuras de datos y generación de informes.
 
 El objetivo no es únicamente localizar cadenas sospechosas, sino transformar grandes cantidades de registros en información estructurada que facilite la identificación y posterior investigación de posibles incidentes de seguridad.
-
-**Un proyecto práctico para seguir desarrollando conocimientos de Python, análisis de logs y detección de amenazas.**
