@@ -110,7 +110,7 @@ cd <NOMBRE_DEL_REPOSITORIO>
 **2. Ejecutar el analizador:**
 
 ```bash
-python log_analyzer.py -f access.log
+python cs39_log_analyzer.py -f access.log
 ```
 
 **3. Consultar los resultados:**
